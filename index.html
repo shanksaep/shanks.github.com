@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shanks | Linktree</title>
+  <meta name="description" content="Retrouvez Shanks sur TikTok, YouTube et Discord.">
+  
+  <!-- Preconnect and fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Video Background -->
+  <div class="video-bg-container">
+    <video autoplay loop muted playsinline id="bg-video" class="video-bg">
+      <source src="assets/FINISPTN.mp4" type="video/mp4">
+    </video>
+    <div class="video-overlay"></div>
+  </div>
+
+  <!-- Main Container -->
+  <main class="container">
+    <div class="glass-card main-card" id="main-profile-card">
+      
+      <!-- Profile Header -->
+      <header class="profile-header">
+        <!-- Avatar Wrapper with Beige Outline -->
+        <div class="avatar-container">
+          <div class="avatar-ring" id="avatar-ring"></div>
+          <div class="avatar-skeleton shimmer" id="avatar-skeleton"></div>
+          <img id="discord-avatar" class="avatar-img hidden" src="" alt="Discord Avatar">
+          <!-- Status Indicator Dot -->
+          <div class="status-dot offline" id="status-dot" title="Hors-ligne"></div>
+        </div>
+        
+        <!-- User Names and Status -->
+        <div class="profile-info">
+          <h1 class="display-name" id="display-name">
+            <span class="text-skeleton shimmer width-small"></span>
+          </h1>
+          <p class="username" id="username">
+            <span class="text-skeleton shimmer width-medium"></span>
+          </p>
+          
+          <!-- Explicit Discord Status Badge -->
+          <div class="discord-status-badge" id="discord-status-badge">
+            <span class="status-badge-dot offline" id="badge-dot"></span>
+            <span class="status-badge-text" id="badge-text">Hors-ligne</span>
+          </div>
+
+          <div class="discord-activity" id="discord-activity">
+            <span class="text-skeleton shimmer width-large"></span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Links Wrapper -->
+      <section class="links-section">
+        
+        <!-- TikTok Link -->
+        <a href="https://www.tiktok.com/@shankssvlr" target="_blank" rel="noopener noreferrer" class="link-item glass-button" id="link-tiktok">
+          <div class="lightsweep"></div>
+          <div class="link-icon-wrapper">
+            <!-- TikTok SVG Icon -->
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.02 1.59 4.23.99 1.15 2.37 1.95 3.84 2.26v3.74c-1.39-.08-2.75-.54-3.92-1.34-.66-.46-1.24-1.04-1.7-1.72-.02 2.76-.01 5.51-.01 8.27-.07 1.48-.48 2.97-1.27 4.22-.92 1.39-2.32 2.45-3.95 2.87-1.63.46-3.41.36-4.99-.3-1.58-.69-2.88-1.95-3.6-3.52-.77-1.63-.88-3.53-.32-5.23.51-1.63 1.6-3.04 3.06-3.95 1.51-.97 3.37-1.37 5.15-1.12.01 1.39-.01 2.78-.01 4.17-.93-.26-1.94-.13-2.77.36-.78.43-1.38 1.16-1.66 2.01-.31.85-.24 1.8.18 2.59.41.81 1.17 1.42 2.06 1.66.9.27 1.88.16 2.7-.28.84-.44 1.45-1.25 1.67-2.18.06-1.72.03-3.44.04-5.16 0-3.15-.01-6.3 0-9.45z"/>
+            </svg>
+          </div>
+          <div class="link-content">
+            <span class="link-title">TikTok</span>
+            <span class="link-subtitle">@shankssvlr</span>
+          </div>
+          <div class="link-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </div>
+        </a>
+
+        <!-- YouTube Link -->
+        <a href="https://www.youtube.com/channel/UCXzqISjVYW5JkspwEGTV-1A" target="_blank" rel="noopener noreferrer" class="link-item glass-button" id="link-youtube">
+          <div class="lightsweep"></div>
+          <div class="link-icon-wrapper">
+            <!-- YouTube SVG Icon -->
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.517 3.545 12 3.545 12 3.545s-7.516 0-9.387.507a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.871.507 9.387.507 9.387.507s7.517 0 9.387-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            </svg>
+          </div>
+          <div class="link-content">
+            <span class="link-title">YouTube</span>
+            <span class="link-subtitle">Chaîne YouTube</span>
+          </div>
+          <div class="link-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </div>
+        </a>
+
+        <!-- Discord Copy Button -->
+        <button class="link-item glass-button" id="copy-discord" data-discord-id="934506408869769216">
+          <div class="lightsweep"></div>
+          <div class="link-icon-wrapper">
+            <!-- Discord SVG Icon -->
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.094 13.094 0 0 1-1.873-.894.077.077 0 0 1-.008-.128c.126-.093.252-.19.372-.287a.075.075 0 0 1 .077-.011c3.92 1.793 8.18 1.793 12.061 0a.073.073 0 0 1 .078.009c.12.099.246.195.373.289a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.894.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.156-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.156 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.156-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.156 2.418z"/>
+            </svg>
+          </div>
+          <div class="link-content">
+            <span class="link-title">Discord</span>
+            <span class="link-subtitle" id="discord-subtitle">934506408869769216</span>
+          </div>
+          <!-- Copy / Success Indicator Status -->
+          <div class="link-arrow" id="copy-arrow-icon">
+            <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <svg class="check-icon hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+        </button>
+
+      </section>
+
+      <!-- Minimal branding / footer -->
+      <footer class="card-footer">
+        <p>&copy; Shanks. Tous droits réservés.</p>
+      </footer>
+    </div>
+  </main>
+
+  <!-- Floating Volume Controller -->
+  <div class="volume-control" id="volume-control">
+    <button id="sound-toggle" class="sound-toggle-btn" aria-label="Contrôle du volume" title="Contrôle du volume">
+      <!-- Mute Icon (starts visible) -->
+      <svg class="sound-icon mute-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <line x1="23" y1="9" x2="17" y2="15"></line>
+        <line x1="17" y1="9" x2="23" y2="15"></line>
+      </svg>
+      <!-- Low Volume Icon (starts hidden) -->
+      <svg class="sound-icon low-volume-icon hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+      </svg>
+      <!-- High Volume Icon (starts hidden) -->
+      <svg class="sound-icon high-volume-icon hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+      </svg>
+    </button>
+    <div class="volume-slider-container">
+      <input type="range" id="volume-slider" min="0" max="1" step="0.05" value="0.5" aria-label="Volume">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
